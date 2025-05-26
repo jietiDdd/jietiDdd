@@ -6,8 +6,8 @@
 
 ## Github 数据预览
 
-![](https://github-readme-stats.vercel.app/api?username=jietiDdd&show_icons=true&theme=transparent)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jietiDdd)](https://github.com/anuraghazra/github-readme-stats)
+![](https://github-readme-stats.vercel.app/api?username=jietiDdd&show_icons=true&theme=transparent&count_private=true)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jietiDdd&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 联系我
 
