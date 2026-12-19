@@ -1,0 +1,41 @@
+name: Profile animations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 17 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile.yml'
+permissions:
+  contents: write
+concurrency: profile-art
+jobs:
+  render:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile-art/snake.svg
+            profile-art/snake-dark.svg?palette=github-dark
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publish profile graphics
+        run: |
+          set -eu
+          test -s profile-art/snake.svg
+          test -s profile-art/snake-dark.svg
+          test -s profile-3d-contrib/profile-night-rainbow.svg
+          cp profile-3d-contrib/profile-night-rainbow.svg profile-art/rainbow.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile-art/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh contribution animations"
+            git push
+          fi
