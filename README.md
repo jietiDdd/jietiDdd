@@ -1,44 +1,50 @@
-<p align="center"><img src="https://i.imgur.com/A6bWGFl.gif"/></p>
+<!-- Layout inspired by https://github.com/zyh3699/awesome-github-readme-profile -->
+<img width="100%" alt="jietiDdd · Software Engineering @ SJTU" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=220&section=header&text=jietiDdd&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=SOFTWARE%20ENGINEERING%20%2F%20SJTU&descAlignY=57&descSize=18" />
 
-## 你好，我是jietiDdd 👋
+<p align="center">
+  <a href="https://jietiDdd.github.io/"><img alt="Hello, I'm jietiDdd!" width="620" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2700&pause=1100&color=9680FF&center=true&vCenter=true&width=620&lines=Hello%2C+I%27m+jietiDdd+%3A%29;Software+Engineering+%40+SJTU;GPUs%2C+distributed+systems+%26+light+novels" /></a>
+</p>
 
-我是jietiDdd，来自上海交通大学软件工程专业，是一名本科学生，目前在csdiy上学习知识。
+<p align="center">
+  <a href="https://jietiDdd.github.io/"><img src="https://img.shields.io/badge/BLOG-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="个人博客" /></a>
+  <a href="mailto:jieti225@sjtu.edu.cn"><img src="https://img.shields.io/badge/SJTU_MAIL-5254CA?style=for-the-badge&logo=maildotru&logoColor=white" alt="jieti225@sjtu.edu.cn" /></a>
+  <a href="mailto:2429908479@qq.com"><img src="https://img.shields.io/badge/QQ_MAIL-088BAD?style=for-the-badge&logo=tencentqq&logoColor=white" alt="2429908479@qq.com" /></a>
+</p>
 
-## Github 数据预览
+<p align="center">
+  我是 <b>jietiDdd</b>，上海交通大学软件工程专业本科生。<br/>
+  跟着 <a href="https://csdiy.wiki/">CS 自学指南</a> 学计算机，也在博客里写课程笔记和轻小说读后感。
+</p>
 
-![](https://github-readme-stats.vercel.app/api?username=jietiDdd&show_icons=true&theme=transparent&count_private=true)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jietiDdd&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+<h2 align="center">⚡ Tech Stack · 技能树</h2>
 
-## 联系我
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,js,react,spring&theme=dark" width="390" alt="C++ · Java · Python · JavaScript · React · Spring" />
+</p>
 
-[![个人博客](https://img.shields.io/badge/个人博客-jietiDdd.github.io-green.svg "个人博客")](https://jietiDdd.github.io)
-[![Mail Badge](https://img.shields.io/badge/-2429908479@qq.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:2429908479@qq.com)](mailto:2429908479@qq.com)
-[![Mail Badge](https://img.shields.io/badge/-jieti225@sjtu.edu.cn-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:jieti225@sjtu.edu.cn)](mailto:jieti225@sjtu.edu.cn)
+<h2 align="center">📡 Blog · 博客频道</h2>
 
-## 我的技能
+| 频道 | 精选文章 | 关键词 |
+| :--- | :--- | :--- |
+| 🟣 并行计算 | [GPU 与 FlashAttention](https://jietiddd.github.io/2026/01/01/CSE-lecture25-GPUs-and-FlashAttention/) | <code>GPU</code> <code>Attention</code> |
+| 🔵 分布式系统 | [分布式训练](https://jietiddd.github.io/2026/01/01/CSE-lecture27-Distributed-Training/) | <code>MapReduce</code> <code>计算图</code> |
+| 🟢 轻小说 | [《暗少》前七卷读后感](https://jietiddd.github.io/2026/12/15/暗少前七卷小说读后感-md/) | <code>某系列</code> <code>ITEM</code> |
 
-- 编程语言：
-  ![C++](https://img.shields.io/badge/-C++-000000?style=flat&logo=c%2B%2B)
-  ![Java](https://img.shields.io/badge/-Java-000000?style=flat&logo=java)
-  ![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
-- 工具：
-  ![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react)
-  ![Spring](https://img.shields.io/badge/-Spring-000000?style=flat&logo=spring)
+<h2 align="center">🌌 GitHub · 活动星图</h2>
 
+<p align="center">
+  <img width="32%" alt="仓库语言分布" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jietiDdd&theme=tokyonight" />
+  <img width="32%" alt="GitHub 统计" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jietiDdd&theme=tokyonight" />
+  <img width="32%" alt="提交时间分布（UTC+8）" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jietiDdd&theme=tokyonight&utcOffset=8" />
+</p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-art/snake-dark.svg" />
+  <img width="100%" src="./profile-art/snake.svg" alt="贡献贪吃蛇" />
+</picture>
 
-<!--
-**jietiDdd/jietiDdd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jietiDdd&theme=tokyonight" alt="贡献记录" />
 
-Here are some ideas to get you started:
+<img width="100%" src="./profile-art/rainbow.svg" alt="3D 彩虹贡献图" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="100%" alt="Thanks for visiting!" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=120&section=footer&text=Thanks%20for%20visiting%21&fontColor=ffffff&fontSize=21&fontAlignY=72&animation=twinkling" />
