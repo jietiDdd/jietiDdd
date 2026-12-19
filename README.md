@@ -9,8 +9,7 @@
   <a href="https://jietiDdd.github.io/"><img src="https://img.shields.io/badge/BLOG-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="个人博客" /></a>
   <a href="mailto:jieti225@sjtu.edu.cn"><img src="https://img.shields.io/badge/SJTU_MAIL-5254CA?style=for-the-badge&logo=maildotru&logoColor=white" alt="jieti225@sjtu.edu.cn" /></a>
   <a href="mailto:2429908479@qq.com"><img src="https://img.shields.io/badge/QQ_MAIL-088BAD?style=for-the-badge&logo=tencentqq&logoColor=white" alt="2429908479@qq.com" /></a>
-  <!-- 在下方 mailto: 后填入你的 Gmail 地址 -->
-  <a href="mailto:"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="mailto:jieti2508d@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="jieti2508d@gmail.com" /></a>
 </p>
 
 <p align="center">
