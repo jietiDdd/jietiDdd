@@ -2,7 +2,9 @@
 <img width="100%" src="./arcade/banner.svg" alt="jietiDdd · Player 01 · Software Engineering at SJTU" />
 
 <p align="center">
-  <a href="https://jietiDdd.github.io/"><img alt="Player 01 connected! Main Quest: Writing Blog Posts" width="620" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2700&pause=1100&color=9680FF&center=true&vCenter=true&width=620&lines=Player+01+connected%21;Main+Quest%3A+Writing+Blog+Posts" /></a>
+  <!-- player:typing -->
+  <a href="https://jietiDdd.github.io/"><img alt="Player 01 connected! · Main Quest: Writing Blog Posts · Future Plan: Build an Agent Sandbox" width="620" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2700&pause=1100&color=9680FF&center=true&vCenter=true&width=620&lines=Player+01+connected%21;Main+Quest%3A+Writing+Blog+Posts;Future+Plan%3A+Build+an+Agent+Sandbox" /></a>
+  <!-- /player:typing -->
 </p>
 
 <p align="center">
@@ -21,11 +23,45 @@
 
 <h2 align="center">🎮 PLAYER 01 · 玩家档案</h2>
 
-<img width="100%" src="./arcade/status.svg" alt="玩家 jietiDdd · 上海交通大学软件工程 · 即将毕业 · 正在写博客" />
+<img width="100%" src="./arcade/status.svg" alt="jietiDdd · STATUS.EXE · 玩家状态和当前任务" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,py,js,go,react,spring,mysql,redis&theme=dark" width="390" alt="C++ · Java · Python · JavaScript · Go · React · Spring · MySQL · Redis" />
 </p>
+
+<img width="100%" src="./arcade/divider.svg" alt="" />
+
+<h2 align="center">💬 CHATGPT.EXE · 提示词存档</h2>
+
+<p align="center">
+  <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/OPEN_CHATGPT-087F70?style=for-the-badge" alt="打开 ChatGPT" /></a>
+</p>
+
+<details>
+<summary>📝 SAVE 01 · 把课程笔记写成博客</summary>
+
+```text
+请当我的技术博客编辑。读完下面的笔记后，先找出最值得讲清楚的一个问题，
+再给我一个标题和三段式提纲。挑一个能手算的小例子，指出读者最容易卡住的步骤。
+保留我的第一人称语气，把需要我补充或核实的地方标出来。先等我确认提纲。
+
+我的笔记：
+[粘贴在这里]
+```
+
+</details>
+
+<details>
+<summary>🕹️ SAVE 02 · 设计第一个 Agent Sandbox</summary>
+
+```text
+我想做一个 Agent Sandbox，让智能体在临时工作区里完成一个小任务。
+请先问我三个问题，确认要运行的任务、可用的环境和允许的操作。
+等我回答后，给出一个周末能做完的原型方案，说明如何隔离文件、限制网络、
+设置超时和回收资源。最后给出一个正常案例和两个应被拒绝的测试案例。
+```
+
+</details>
 
 <img width="100%" src="./arcade/divider.svg" alt="" />
 

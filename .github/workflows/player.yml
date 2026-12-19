@@ -1,0 +1,30 @@
+name: Refresh player card
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - arcade/status.json
+      - arcade/render.py
+      - .github/workflows/player.yml
+permissions:
+  contents: write
+concurrency: player-card
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: main
+      - run: python3 arcade/render.py
+      - name: Save player card and typing banner
+        run: |
+          git add -- arcade/status.svg README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync player card and typing banner from status.json"
+          git pull --rebase origin main
+          git push origin HEAD:main

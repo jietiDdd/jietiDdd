@@ -1,0 +1,15 @@
+{
+  "status": "Graduating soon",
+  "quest": "Writing Blog Posts",
+  "future_plan": "Build an Agent Sandbox",
+  "card_title": "STATUS.EXE",
+  "player": "PLAYER 1",
+  "fields": [
+    ["PLAYER", "jietiDdd"],
+    ["CLASS", "SOFTWARE ENGINEERING"],
+    ["BASE", "SJTU / SHANGHAI"]
+  ],
+  "stack": ["C++", "JAVA", "PY", "JS", "GO", "REACT", "SPRING", "MYSQL", "REDIS"],
+  "theme": "dusk",
+  "character": "ghost"
+}
